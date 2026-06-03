@@ -28,7 +28,19 @@ I enjoy working with structured data, dashboards, business questions, and turnin
 
 ## Featured Projects
 
-### 1. ICM Sales SQL Case Study
+### 1. Power BI Sales & Customer Analysis Dashboard
+
+Multi-page Power BI dashboard focused on sales performance, product category analysis, customer segmentation, geographical sales distribution, and custom DAX measures.
+
+**Tools:** Power BI, Power Query, DAX
+**Skills shown:** KPI dashboard design, sales analysis, customer segmentation, geographical analysis, interactive slicers, DAX measures, business reporting
+
+[View project](https://github.com/shust3101/power-bi-sales-customer-analysis)
+
+---
+
+
+### 2. ICM Sales SQL Case Study
 SQL case study based on sales, invoices, products, territories, quotas, and commission-related business logic.
 
 **Tools:** SQL  
@@ -38,7 +50,7 @@ SQL case study based on sales, invoices, products, territories, quotas, and comm
 
 ---
 
-### 2. Budget and Lessons Dashboard
+### 3. Budget and Lessons Dashboard
 Excel dashboard project for tracking income, expenses, savings, students, lessons, packages, and payments.
 
 **Tools:** Excel  
@@ -48,7 +60,7 @@ Excel dashboard project for tracking income, expenses, savings, students, lesson
 
 ---
 
-### 3. Sales Dashboard in Excel
+### 4. Sales Dashboard in Excel
 Excel sales dashboard showing revenue, product performance, category analysis, and key sales indicators.
 
 **Tools:** Excel  
