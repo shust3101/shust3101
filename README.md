@@ -68,6 +68,18 @@ Excel sales dashboard showing revenue, product performance, category analysis, a
 
 [View project](https://github.com/shust3101/sales-dashboard-excel)
 
+---
+
+### 5. Power BI HR Analytics Dashboard
+
+Power BI dashboard analyzing employee attrition, workforce segmentation, salary distribution, job satisfaction, work-life balance, and performance indicators.
+
+**Tools:** Power BI, Power Query, DAX, HR Analytics, Data Visualization
+
+**Skills shown:** Dashboard Design, Data Cleaning, Data Modeling, DAX Measures, KPI Reporting, Employee Attrition Analysis, Workforce Segmentation, Business Insights, Data Storytelling
+
+[View project](https://github.com/shust3101/power-bi-hr-analytics-dashboard)
+
 ## Current Focus
 
 I am currently improving my portfolio by:
